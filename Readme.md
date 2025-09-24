@@ -16,8 +16,8 @@ A simple command-line todo application built with **Node.js** using the `readlin
 
 1. Clone the repository or download the code:
 
-```bash
-git clone <your-repo-link>
+
+git clone <https://github.com/Vibhay007/todo.git>
 
 ##  How to Run
 
